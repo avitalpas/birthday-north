@@ -2,7 +2,11 @@
 <html lang="he" dir="rtl">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- reliability:head -->
+<link rel="stylesheet" href="/reliability/client.css">
+<script src="/reliability/client.js"></script>
+<!-- /reliability:head -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
     <title>יום הולדת לאוראללל 🎂</title>
@@ -10,8 +14,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Gveret+Levin&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
   </head>
-  <body>
-    <div id="root"></div>
+  <body data-reliability-area="frontend">
+<!-- reliability:boot --><section id="portal-boot" role="status" aria-live="polite"><strong>העמוד נטען</strong></section><!-- /reliability:boot -->
+
+<div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
     <script async src="//www.instagram.com/embed.js"></script>
   </body>
